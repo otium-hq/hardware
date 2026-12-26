@@ -1,6 +1,6 @@
-# hardware 🪑
+# parts 🪑
 
-![](https://img.shields.io/gitlab/pipeline-status/otium-hq/hardware?branch=main&logo=gitlab)
+![](https://img.shields.io/gitlab/pipeline-status/otium-hq/parts?branch=main&logo=gitlab)
 
 > Everything OTIUM makes or finishes itself: tiles, cases and stands. One repo, because the server and the TV streamer share a tile, and all of them share the same tools. See the [system](../otium/readme.md).
 

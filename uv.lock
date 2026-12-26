@@ -363,7 +363,7 @@ wheels = [
 ]
 
 [[package]]
-name = "hardware"
+name = "parts"
 version = "1.0.0b0"
 source = { virtual = "." }
 dependencies = [
