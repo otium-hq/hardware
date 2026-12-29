@@ -11,7 +11,7 @@
 | [`tile/`](tile/readme.md) | solid walnut face floating on Framework's slotted tile, for the server's front (21) and the streamer's (3) | walnut. Black and white use Framework's own black and gray tiles |
 | [`server_case/`](server_case/readme.md) | Framework's own case, painted satin silver | white, walnut |
 | `tv_case/` | our case for the TV streamer, three tiles across the front | all |
-| `speaker_base/` | makes the Edifier D32 and the puck one unit | all |
+| `speaker_base/` | makes the Edifier (D32 and D12) and the puck one unit | all |
 | `phone_case/` | the phone's case | all |
 
 A folder appears when its work starts. Everything about a product is in its folder, so any of them can go without breaking the rest. One link is wanted: `tv_case/` takes its size from `tile/`.
