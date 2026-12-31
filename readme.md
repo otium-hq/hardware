@@ -45,7 +45,7 @@ A folder appears when its work starts. Everything about a product is in its fold
 ```
 
 > the stand looks like the server's and the streamer's tiles, in walnut, gray and black <br>
-> it charges by cable: the Fairphone (Gen. 6 and 6+) has [no wireless charging](https://support.fairphone.com/hc/en-us/articles/24463093338898-The-Fairphone-Gen-6-FAQ). A standard USB-C cable (60 W, for a 30 W charger) goes straight through, no electronics of our own <br>
+> it charges by cable: the Fairphone (Gen. 6+) has [no wireless charging](https://support.fairphone.com/hc/en-us/articles/24463093338898-The-Fairphone-Gen-6-FAQ). A standard USB-C cable (60 W, for a 30 W charger) goes straight through, no electronics of our own <br>
 > the phone's weight rests on the stand, never on the plug, and the plug still fits with the case on <br>
 > upright at a reading angle, because that's where the morning brief is read. The phone's microphone and speaker stay free <br>
 > costs for the shop, for the case and the stand each: materials, finishing, our setup time
