@@ -12,7 +12,8 @@
 | [`server_case/`](server_case/readme.md) | Framework's own case, painted satin silver | white, walnut |
 | `tv_case/` | our case for the TV streamer, three tiles across the front | all |
 | `speaker_base/` | makes the Edifier (D32 and D12) and the puck one unit | all |
-| `phone_case/` | the phone's case | all |
+| `phone_case/` | the phone's case, comes with every phone | all |
+| `phone_stand/` | charging dock the phone stands on in its case, comes with every phone | all |
 
 A folder appears when its work starts. Everything about a product is in its folder, so any of them can go without breaking the rest. One link is wanted: `tv_case/` takes its size from `tile/`.
 
@@ -37,6 +38,17 @@ A folder appears when its work starts. Everything about a product is in its fold
 > the streamer's board comes first: its size, ports and heat decide the case <br>
 > no metal near the streamer's Wi-Fi antenna, tiles and paint included: metal there weakens the signal. Measure the Wi-Fi with the case on and off <br>
 > the case's front is a whole number of tiles, so a new tile is tested in both
+
+```
+ phone + its case ──► phone_case ──► phone_stand
+ USB-C cable + plug ─────────────────────┘
+```
+
+> the stand looks like the server's and the streamer's tiles, in walnut, gray and black <br>
+> it charges by cable: the Fairphone (Gen. 6 and 6+) has [no wireless charging](https://support.fairphone.com/hc/en-us/articles/24463093338898-The-Fairphone-Gen-6-FAQ). A standard USB-C cable (60 W, for a 30 W charger) goes straight through, no electronics of our own <br>
+> the phone's weight rests on the stand, never on the plug, and the plug still fits with the case on <br>
+> upright at a reading angle, because that's where the morning brief is read. The phone's microphone and speaker stay free <br>
+> costs for the shop, for the case and the stand each: materials, finishing, our setup time
 
 ## From file to part
 
