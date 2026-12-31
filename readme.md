@@ -35,6 +35,7 @@ A folder appears when its work starts. Everything about a product is in its fold
 ```
 
 > the streamer's board comes first: its size, ports and heat decide the case <br>
+> no metal near the streamer's Wi-Fi antenna, tiles and paint included: metal there weakens the signal. Measure the Wi-Fi with the case on and off <br>
 > the case's front is a whole number of tiles, so a new tile is tested in both
 
 ## From file to part
