@@ -11,7 +11,7 @@
 | [`tile/`](tile/readme.md) | solid walnut face floating on Framework's slotted tile, for the server's front (21) and the streamer's (3) | walnut. Black and white use Framework's own black and gray tiles |
 | [`server_case/`](server_case/readme.md) | Framework's own case, painted satin silver | white, walnut |
 | `tv_case/` | our case for the TV streamer, three tiles across the front | all |
-| `speaker_base/` | makes the Edifier (D32 and D12) and the puck one unit | all |
+| `speaker_base/` | makes the Edifier (D32 and D12) and the puck one unit: one solid piece, no feet, set back underneath so it looks like it floats | all |
 | `phone_case/` | Fairphone's own black case, with our panel on a spare lower back cover, showing through the window in the case's back. Comes with every phone | walnut and gray get a panel. Black uses the case as it is |
 | `phone_stand/` | charging dock the phone stands on in its case, comes with every phone | all |
 
@@ -52,6 +52,16 @@ A folder appears when its work starts. Everything about a product is in its fold
 > the stand is low, so the cable needs an angled plug on the phone's side: we include one. A weight inside keeps the stand from tipping when somebody taps the top of the screen: test that with a printed one first <br>
 > upright at a reading angle, because that's where the morning brief is read. The phone's microphone and speaker stay free <br>
 > costs for the shop, for the case and the stand each: materials, finishing, our setup time
+
+```
+ Edifier's feet + the puck's openings ──► speaker_base
+```
+
+> people carry it like a tray: the sides are set back underneath, deep enough for fingers. Speaker, base and puck come along in one go <br>
+> the speaker's own feet stand in shallow dents, so there's no drilling and no glue <br>
+> the puck sits almost level with the top, and its white underside shows below the front edge. Its speaker holes are in that strip and stay open <br>
+> the puck's mute switch is on its side: leave room for a finger <br>
+> solid aluminum is too heavy for the D12's base, so that one is hollow underneath <br>
 
 ## From file to part
 
