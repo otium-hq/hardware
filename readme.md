@@ -12,7 +12,7 @@
 | [`server_case/`](server_case/readme.md) | Framework's own case, painted satin silver | white, walnut |
 | `tv_case/` | our case for the TV streamer, three tiles across the front | all |
 | `speaker_base/` | makes the Edifier (D32 and D12) and the puck one unit | all |
-| `phone_case/` | the phone's case, comes with every phone | all |
+| `phone_case/` | Fairphone's own black case, with our panel on a spare lower back cover, showing through the window in the case's back. Comes with every phone | walnut and gray get a panel. Black uses the case as it is |
 | `phone_stand/` | charging dock the phone stands on in its case, comes with every phone | all |
 
 A folder appears when its work starts. Everything about a product is in its folder, so any of them can go without breaking the rest. One link is wanted: `tv_case/` takes its size from `tile/`.
@@ -44,9 +44,12 @@ A folder appears when its work starts. Everything about a product is in its fold
  USB-C cable + plug ─────────────────────┘
 ```
 
-> the stand looks like the server's and the streamer's tiles, in walnut, gray and black <br>
+> no metal in the panel, its glue or its gray finish: the phone's antennas are near. Test mobile signal, Wi-Fi, GPS and tap to pay with and without the panel <br>
+> the panel takes the place of Fairphone's card holder and finger loop: they screw on where the lower back cover goes, so it's one or the other <br>
+> the stand looks like the server's and the streamer's tiles, in walnut, gray and black. The walnut one has a thin brass line around its base: test the phone's signal on the stand too <br>
 > it charges by cable: the Fairphone (Gen. 6+) has [no wireless charging](https://support.fairphone.com/hc/en-us/articles/24463093338898-The-Fairphone-Gen-6-FAQ). A standard USB-C cable (60 W, for a 30 W charger) goes straight through, no electronics of our own <br>
 > the phone's weight rests on the stand, never on the plug, and the plug still fits with the case on <br>
+> the stand is low, so the cable needs an angled plug on the phone's side: we include one. A weight inside keeps the stand from tipping when somebody taps the top of the screen: test that with a printed one first <br>
 > upright at a reading angle, because that's where the morning brief is read. The phone's microphone and speaker stay free <br>
 > costs for the shop, for the case and the stand each: materials, finishing, our setup time
 
