@@ -12,8 +12,8 @@
 | [`server_case/`](server_case/readme.md) | Framework's own case, painted satin silver | white, walnut |
 | `tv_case/` | our case for the TV streamer, three tiles across the front | all |
 | `speaker_base/` | makes the Edifier (D32 and D12) and the puck one unit: one solid piece, no feet, set back underneath so it looks like it floats | all |
-| `phone_case/` | Fairphone's own black case, with our panel filling the window in its back. The case's edge holds the panel: no screws, no glue. A small OTIUM mark near the bottom. Comes with every phone | all |
-| `phone_stand/` | charging dock the phone stands on in its case, comes with every phone | all |
+| `phone_case/` | Fairphone's own black case, with our panel filling the window in its back. The case's edge holds the panel: no screws, no glue. A small OTIUM mark near the bottom | all |
+| `phone_stand/` | charging dock the phone stands on in its case | all |
 
 A folder appears when its work starts. Everything about a product is in its folder, so any of them can go without breaking the rest. One link is wanted: `tv_case/` takes its size from `tile/`.
 
